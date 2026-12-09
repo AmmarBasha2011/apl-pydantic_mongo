@@ -1,20 +1,20 @@
 {
-  "name": "pydantic_mongo",
-  "package": "pydantic-mongo",
-  "version": "1.0.0",
-  "title": "مكتبة pydantic_mongo — مكتبة pydantic_mongo للغة APL للغة APL",
-  "description": "مكتبة pydantic_mongo للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_mongo.",
-  "entry": "pydantic_mongo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydantic-mongo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydantic_mongo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_mongo"
+ "name": "pydantic_mongo",
+ "package": "pydantic-mongo",
+ "version": "1.0.0",
+ "title": "مكتبة pydantic_mongo للغة APL",
+ "description": "مكتبة pydantic_mongo للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_mongo.",
+ "entry": "pydantic_mongo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydantic-mongo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydantic_mongo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_mongo"
 }
